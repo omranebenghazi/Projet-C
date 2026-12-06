@@ -1,0 +1,5 @@
+# Configuration des salles et tarifs horaires
+# Format: nom|capacite|tarif_horaire|equipements
+Coworking Hub|40|15.00|Prises multiples, Cafe, Wi-Fi fibre
+Salle Carthage|25|45.00|Visioconference, Ecran geant, Micros
+Salle Atlas|10|25.00|Projecteur 4K, Tableau blanc, Wi-Fi
